@@ -35,7 +35,7 @@ export function Navbar() {
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 md:px-8">
         <Link to="/" className="font-display text-xl font-bold text-white flex items-center gap-1.5">
-          STOZ<span className="text-[#C8F53F]">.</span>RESUME
+          CareerCraft<span className="text-[#C8F53F]">.</span>RESUME
         </Link>
 
         <nav className="hidden md:flex items-center gap-8">
